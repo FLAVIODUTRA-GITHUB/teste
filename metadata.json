@@ -1,0 +1,6 @@
+{
+  "name": "CSK Logística Follow Up",
+  "description": "Planilha e painel interativo de acompanhamento de processos de importação (Aéreo/Marítimo) com automações de notificações, DTA/Rodoviário, CCT/CE Mercante, Invoice AG e Seguro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
